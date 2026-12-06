@@ -1,6 +1,6 @@
 ---
 name: pwn-agent
-description: Use when solving an authorized CTF pwnable challenge from supplied artifacts, including ELF analysis, exploit development, debugging, or flag verification.
+description: Use when solving an authorized CTF pwnable or kernel exploitation challenge from supplied artifacts, including ELF analysis, exploit development, debugging, or flag verification.
 ---
 
 # Pwn Agent
